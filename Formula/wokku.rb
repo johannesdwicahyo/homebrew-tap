@@ -1,9 +1,9 @@
 class Wokku < Formula
   desc "CLI for Wokku Cloud — deploy and manage apps, databases and storage"
   homepage "https://wokku.cloud"
-  url "https://rubygems.org/downloads/wokku-cli-0.17.0.gem"
-  version "0.17.0"
-  sha256 "3e28dfc4cd1126c729f6b721d0658dbbeeb0a99ac5c3493242ae21f092ff09c3"
+  url "https://rubygems.org/downloads/wokku-cli-0.18.0.gem"
+  version "0.18.0"
+  sha256 "8695527a9c26382b5f38fdd97b5d3b24ee7187f411f7e8aac2ad8b2eb7e5dd98"
   license "MIT"
 
   depends_on "ruby"
